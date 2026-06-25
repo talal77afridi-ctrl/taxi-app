@@ -1,0 +1,131 @@
+.floating-actions {
+  position: fixed;
+  right: 22px;
+  bottom: 24px;
+  z-index: 95;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.float-btn {
+  position: relative;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-size: 24px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+  transition: transform 0.3s ease;
+}
+
+.float-btn:hover {
+  transform: translateY(-4px) scale(1.05);
+}
+
+.float-wa {
+  background: #25d366;
+  animation: pulse-wa 2s infinite;
+}
+
+.float-call {
+  background: var(--yellow);
+  color: #111;
+  animation: pulse-call 2s infinite;
+}
+
+.float-tip {
+  position: absolute;
+  right: 66px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #1c1c1c;
+  border: 1px solid var(--border);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 7px 13px;
+  border-radius: 8px;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.25s ease;
+  pointer-events: none;
+}
+
+.float-tip::before {
+  content: "";
+  position: absolute;
+  right: -5px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-width: 5px 0 5px 5px;
+  border-style: solid;
+  border-color: transparent transparent transparent #1c1c1c;
+}
+
+.float-btn:hover .float-tip {
+  opacity: 1;
+  visibility: visible;
+  right: 70px;
+}
+
+@keyframes pulse-wa {
+  0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5); }
+  70% { box-shadow: 0 0 0 14px rgba(37, 211, 102, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+
+@keyframes pulse-call {
+  0% { box-shadow: 0 0 0 0 rgba(254, 201, 1, 0.5); }
+  70% { box-shadow: 0 0 0 14px rgba(254, 201, 1, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(254, 201, 1, 0); }
+}
+
+/* Sticky mobile Call Now bar (hidden on desktop) */
+.mobile-call-bar {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .floating-actions {
+    right: 16px;
+    bottom: 78px;
+  }
+  .float-btn {
+    width: 50px;
+    height: 50px;
+    font-size: 22px;
+  }
+  /* On mobile, call is shown via the dedicated bottom bar */
+  .float-call {
+    display: none;
+  }
+
+  .mobile-call-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 96;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: var(--yellow);
+    color: #111;
+    font-weight: 700;
+    font-size: 16px;
+    padding: 14px 16px;
+    box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.3);
+  }
+  .mobile-call-bar svg {
+    font-size: 18px;
+  }
+  .mcb-num {
+    font-weight: 600;
+    opacity: 0.85;
+  }
+}

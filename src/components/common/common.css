@@ -1,0 +1,437 @@
+/* ---------- STARS ---------- */
+.stars {
+  display: inline-flex;
+  gap: 3px;
+  color: var(--yellow);
+  font-size: 14px;
+}
+
+/* ---------- SERVICE CARD ---------- */
+.service-card {
+  display: flex;
+  flex-direction: column;
+}
+.service-img {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+.service-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+.service-card:hover .service-img img {
+  transform: scale(1.08);
+}
+.service-icon {
+  position: absolute;
+  bottom: -24px;
+  left: 24px;
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: var(--yellow);
+  color: #111;
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+}
+.service-body {
+  padding: 38px 24px 26px;
+}
+.service-body h3 {
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+.service-body p {
+  color: var(--gray-light);
+  font-size: 14.5px;
+  margin-bottom: 18px;
+}
+.read-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--yellow);
+  font-weight: 600;
+  font-size: 14px;
+}
+.read-more svg {
+  transition: transform 0.3s;
+}
+.read-more:hover svg {
+  transform: translateX(5px);
+}
+
+/* ---------- TAXI CARD ---------- */
+.taxi-card {
+  display: flex;
+  flex-direction: column;
+}
+.taxi-img {
+  position: relative;
+  height: 210px;
+  overflow: hidden;
+}
+.taxi-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+.taxi-card:hover .taxi-img img {
+  transform: scale(1.07);
+}
+.taxi-tag {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: var(--yellow);
+  color: #111;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 5px 13px;
+  border-radius: 50px;
+}
+.taxi-body {
+  padding: 24px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.taxi-price {
+  margin-bottom: 6px;
+}
+.taxi-price .amount {
+  color: var(--yellow);
+  font-size: 24px;
+  font-weight: 700;
+}
+.taxi-price .unit {
+  color: var(--gray-light);
+  font-size: 13px;
+}
+.taxi-body h3 {
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+.taxi-body > p {
+  color: var(--gray-light);
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+.taxi-meta {
+  display: flex;
+  gap: 20px;
+  padding: 14px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 18px;
+}
+.taxi-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13.5px;
+  color: var(--gray-light);
+}
+.taxi-meta svg {
+  color: var(--yellow);
+}
+.taxi-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: auto;
+}
+.taxi-actions .btn {
+  flex: 1;
+  justify-content: center;
+  padding: 11px 16px;
+  font-size: 14px;
+}
+
+/* ---------- TEAM CARD ---------- */
+.team-card {
+  display: block;
+  text-align: center;
+}
+.team-img {
+  height: 290px;
+  overflow: hidden;
+}
+.team-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+.team-card:hover .team-img img {
+  transform: scale(1.06);
+}
+.team-body {
+  padding: 22px;
+}
+.team-body h3 {
+  font-size: 19px;
+  margin-bottom: 4px;
+}
+.team-role {
+  color: var(--yellow);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* ---------- BLOG CARD ---------- */
+.blog-card {
+  display: flex;
+  flex-direction: column;
+}
+.blog-img {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+  display: block;
+}
+.blog-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+.blog-card:hover .blog-img img {
+  transform: scale(1.07);
+}
+.blog-cat {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: var(--yellow);
+  color: #111;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 13px;
+  border-radius: 50px;
+}
+.blog-body {
+  padding: 24px;
+}
+.blog-meta {
+  display: flex;
+  gap: 18px;
+  font-size: 13px;
+  color: var(--gray-light);
+  margin-bottom: 12px;
+}
+.blog-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.blog-meta svg {
+  color: var(--yellow);
+}
+.blog-body h3 {
+  font-size: 19px;
+  margin-bottom: 12px;
+  line-height: 1.35;
+}
+.blog-body h3 a:hover {
+  color: var(--yellow);
+}
+.blog-body p {
+  color: var(--gray-light);
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+/* ---------- PRODUCT CARD ---------- */
+.product-card {
+  display: flex;
+  flex-direction: column;
+}
+.product-img {
+  position: relative;
+  height: 250px;
+  overflow: hidden;
+  background: #fff;
+}
+.product-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+.product-card:hover .product-img img {
+  transform: scale(1.07);
+}
+.product-tag {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: var(--yellow);
+  color: #111;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 50px;
+}
+.wish-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: all 0.25s;
+}
+.wish-btn:hover,
+.wish-btn.active {
+  background: var(--yellow);
+  color: #111;
+}
+.product-body {
+  padding: 22px;
+  text-align: center;
+}
+.product-cat {
+  color: var(--yellow);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.product-body h3 {
+  font-size: 18px;
+  margin: 8px 0;
+}
+.product-body h3 a:hover {
+  color: var(--yellow);
+}
+.product-price {
+  margin: 12px 0 16px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  align-items: center;
+}
+.product-price .now {
+  color: var(--yellow);
+  font-size: 20px;
+  font-weight: 700;
+}
+.product-price .old {
+  color: var(--gray);
+  text-decoration: line-through;
+  font-size: 15px;
+}
+.product-card.list {
+  flex-direction: row;
+}
+.product-card.list .product-img {
+  width: 260px;
+  flex-shrink: 0;
+  height: auto;
+}
+.product-card.list .product-body {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.product-card.list .product-price,
+.product-card.list .stars {
+  justify-content: flex-start;
+}
+.product-desc {
+  color: var(--gray-light);
+  font-size: 14px;
+  margin: 12px 0;
+}
+@media (max-width: 640px) {
+  .product-card.list {
+    flex-direction: column;
+  }
+  .product-card.list .product-img {
+    width: 100%;
+    height: 250px;
+  }
+}
+
+/* ---------- CTA BANNER ---------- */
+.cta-banner {
+  background-size: cover;
+  background-position: center;
+  padding: 70px 0;
+}
+.cta-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.cta-inner h2 {
+  font-size: 34px;
+  margin: 6px 0 10px;
+}
+.cta-inner p {
+  color: var(--gray-light);
+}
+.cta-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* ---------- FEATURE / ICON BOX ---------- */
+.feature-box {
+  padding: 34px 26px;
+  text-align: center;
+}
+.feature-box .fi {
+  font-size: 40px;
+  margin-bottom: 16px;
+}
+.feature-box h3 {
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+.feature-box p {
+  color: var(--gray-light);
+  font-size: 14px;
+}
+
+/* ---------- STATS ---------- */
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+.stat-item {
+  text-align: center;
+  padding: 20px;
+}
+.stat-item .num {
+  font-size: 46px;
+  font-weight: 800;
+  color: var(--yellow);
+  line-height: 1;
+}
+.stat-item .lbl {
+  margin-top: 10px;
+  color: var(--gray-light);
+  font-size: 15px;
+}
+@media (max-width: 640px) {
+  .stats-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

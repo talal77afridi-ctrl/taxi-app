@@ -1,0 +1,222 @@
+/* =========================================================
+   GLOBAL RESPONSIVE REFINEMENTS
+   Professional breakpoints for tablets & phones.
+   Loaded last so it can fine-tune component styles.
+   ========================================================= */
+
+/* ---------- LARGE TABLETS / SMALL LAPTOPS (<= 1024px) ---------- */
+@media (max-width: 1024px) {
+  :root {
+    --header-h: 76px;
+  }
+  .section {
+    padding: 80px 0;
+  }
+  .hero {
+    padding: 70px 0 80px;
+  }
+  .hero-text h1 {
+    font-size: 46px;
+  }
+  .sec-title,
+  .sec-head .sec-title {
+    font-size: 34px;
+  }
+}
+
+/* ---------- TABLETS (<= 880px) ---------- */
+@media (max-width: 880px) {
+  .topbar-left {
+    gap: 18px;
+  }
+  .container {
+    padding: 0 18px;
+  }
+}
+
+/* ---------- SMALL TABLETS / LARGE PHONES (<= 768px) ---------- */
+@media (max-width: 768px) {
+  :root {
+    --header-h: 70px;
+  }
+  body {
+    font-size: 15px;
+  }
+  .section {
+    padding: 64px 0;
+  }
+  .section-sm {
+    padding: 50px 0;
+  }
+  .logo {
+    font-size: 22px;
+  }
+  .logo-mark {
+    width: 40px;
+    height: 40px;
+  }
+  .logo-mark svg {
+    font-size: 19px;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 56px 0 64px;
+  }
+  .hero-inner {
+    gap: 40px;
+  }
+  .hero-text h1 {
+    font-size: 38px;
+  }
+  .hero-text > p {
+    font-size: 15.5px;
+  }
+  .booking-widget {
+    padding: 26px 22px;
+  }
+
+  /* Headings */
+  .sec-title,
+  .sec-head .sec-title {
+    font-size: 30px;
+  }
+  .sec-head {
+    margin-bottom: 42px;
+  }
+  .page-header {
+    padding: 64px 0;
+  }
+  .page-header h1 {
+    font-size: 34px;
+  }
+
+  /* Section heading lefts stack nicely */
+  .sec-head.between,
+  .sec-head.flex {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  /* CTA banners stack */
+  .cta-inner,
+  .cta-banner-inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 22px;
+  }
+  .cta-inner h2 {
+    font-size: 27px;
+  }
+  .cta-actions {
+    justify-content: center;
+  }
+}
+
+/* ---------- PHONES (<= 600px) ---------- */
+@media (max-width: 600px) {
+  .topbar-inner {
+    justify-content: center;
+    height: auto;
+    padding: 7px 0;
+  }
+  .topbar-left {
+    gap: 14px;
+    justify-content: center;
+  }
+  .topbar-right {
+    display: none;
+  }
+
+  .hero-text h1 {
+    font-size: 32px;
+  }
+  .hero-btns {
+    gap: 12px;
+  }
+  .hero-btns .btn {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+
+  .sec-title,
+  .sec-head .sec-title {
+    font-size: 26px;
+  }
+  .subtitle {
+    font-size: 12.5px;
+    letter-spacing: 1.5px;
+  }
+
+  /* Buttons full width feel on tight screens */
+  .btn {
+    padding: 12px 22px;
+    font-size: 14px;
+  }
+
+  /* Forms */
+  .field input,
+  .field textarea,
+  .field select,
+  .input {
+    padding: 12px 14px;
+  }
+
+  /* Page header breadcrumb */
+  .page-header {
+    padding: 52px 0;
+  }
+  .page-header h1 {
+    font-size: 28px;
+  }
+}
+
+/* ---------- SMALL PHONES (<= 420px) ---------- */
+@media (max-width: 420px) {
+  .container {
+    padding: 0 14px;
+  }
+  .logo {
+    font-size: 20px;
+    gap: 9px;
+  }
+  .logo-mark {
+    width: 36px;
+    height: 36px;
+  }
+  .logo-mark svg {
+    font-size: 17px;
+  }
+  .logo-badge {
+    font-size: 8px;
+    padding: 1px 4px;
+  }
+
+  .hero-text h1 {
+    font-size: 28px;
+  }
+  .hero-btns {
+    flex-direction: column;
+  }
+  .hero-btns .btn {
+    width: 100%;
+  }
+
+  .sec-title,
+  .sec-head .sec-title {
+    font-size: 23px;
+  }
+
+  /* Topbar very tight: show only phone */
+  .topbar-left a:not(:first-child),
+  .topbar-left span {
+    display: none;
+  }
+
+  /* Stats two-up stays, numbers smaller */
+  .stat-item .num,
+  .stats-row .num {
+    font-size: 34px;
+  }
+}
